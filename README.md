@@ -175,3 +175,16 @@ My research interests focus on developing reliable and efficient Deep Learning m
   ⭐ Feel free to explore my repositories and collaborate on AI research projects!
 </p>
 
+
+
+---
+
+## 💖 Support My Work
+
+If you find my research, projects, or learning resources helpful, consider supporting my work on Patreon.
+
+<p align="center">
+  <a href="https://www.patreon.com/ArafatShuvo">
+    <img src="https://img.shields.io/badge/Support%20me%20on-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Support me on Patreon" />
+  </a>
+</p>
